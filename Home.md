@@ -5,6 +5,8 @@ This wiki provides information on the openconnect graphical client
 The client is currently at alpha testing phase. Pre-compiled binaries can be found at:
 * [Windows binaries](http://people.redhat.com/~nmavrogi/openconnect/)
 
-Screenshots:
+
+***
+
 ![Screenshot1](http://people.redhat.com/%7Enmavrogi/openconnect/screenshots/screen1.png)
 ![Screenshot2](http://people.redhat.com/%7Enmavrogi/openconnect/screenshots/screen2.png)
