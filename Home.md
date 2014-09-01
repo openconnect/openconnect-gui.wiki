@@ -9,6 +9,6 @@ To report any issues please use the [issue tracker](https://github.com/nmav/open
 
 ***
 
-![Screenshot1](http://people.redhat.com/%7Enmavrogi/openconnect/screenshots/screen1.png)
-![Screenshot2](http://people.redhat.com/%7Enmavrogi/openconnect/screenshots/screen2.png)
-![Screenshot3](http://people.redhat.com/%7Enmavrogi/openconnect/screenshots/screen3.png)
+![Screenshot-1](http://people.redhat.com/%7Enmavrogi/openconnect/screenshots/screen1.png)
+![Screenshot-2](http://people.redhat.com/%7Enmavrogi/openconnect/screenshots/screen2.png)
+![Screenshot-3](http://people.redhat.com/%7Enmavrogi/openconnect/screenshots/screen3.png)
