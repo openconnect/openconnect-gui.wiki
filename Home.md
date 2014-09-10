@@ -24,4 +24,4 @@ Openconnect is available for almost every available platform.
 * [Android](https://github.com/cernekee/ics-openconnect): An implementation of openconnect for android mobile phones.
 * [OpenWRT](https://github.com/openwrt/packages/tree/master/net/openconnect): A port to openwrt and its luci interface.
 
-[The openconnect server](http://www.infradead.org/ocserv/) is available for Linux and most BSD systems
+The [openconnect server](http://www.infradead.org/ocserv/) is available for Linux and most BSD systems
