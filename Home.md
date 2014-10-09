@@ -19,7 +19,7 @@ To report any issues on the releases please use the [issue tracker](https://gith
 
 ***
 ## Other openconnect clients
-Openconnect is available for almost every available platform.
+Openconnect is available in almost every platform.
 * [Portable command line](http://www.infradead.org/openconnect): The "main" openconnect client, that the gui client is based on. Runs almost everywhere.
 * [Gnome](https://wiki.gnome.org/Projects/NetworkManager/): Through the Network Manager.
 * [KDE](https://userbase.kde.org/NetworkManagement): Through NetworkManagement. 
