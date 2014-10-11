@@ -5,9 +5,8 @@
 The client is currently at beta testing phase.
 
 ***
-### [Available releases](https://github.com/openconnect/openconnect-gui/releases)
-
-To report any issues on the releases please use the [issue tracker](https://github.com/openconnect/openconnect-gui/issues).
+ * [Download](https://github.com/openconnect/openconnect-gui/releases)
+ * [Issue tracker](https://github.com/openconnect/openconnect-gui/issues)
 
 ***
 ## Screenshots
