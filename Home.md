@@ -1,6 +1,6 @@
 ## Openconnect graphical client
 
-[Openconnect](http://www.infradead.org/openconnect/) is an SSL VPN client, that follows a compatible with the CISCO AnyConnect SSL protocol. Openconnect-gui is the graphical client of openconnect for the Microsoft Windows system (or any other system QT and openconnect run at).
+[Openconnect](http://www.infradead.org/openconnect/) is a VPN client, that utilizes TLS and DTLS for secure session establishment, and is compatible with the CISCO AnyConnect SSL VPN protocol. Openconnect-gui is the graphical client of openconnect for the Microsoft Windows system (or any other system QT and openconnect run at).
 
 The client is currently at beta testing phase.
 
