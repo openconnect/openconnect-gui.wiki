@@ -11,7 +11,6 @@ The client is currently at beta testing phase.
 ***
 ## Screenshots
 
-![Screenshot-1](http://people.redhat.com/%7Enmavrogi/openconnect/screenshots/screen-1.png)&nbsp;
 ![Screenshot-2](http://people.redhat.com/%7Enmavrogi/openconnect/screenshots/transfer.png)
 
 ![Screenshot-3](http://people.redhat.com/%7Enmavrogi/openconnect/screenshots/edit.png)
