@@ -8,6 +8,7 @@ The client is currently at beta testing phase.
  * [Download for Windows](https://github.com/openconnect/openconnect-gui/releases)
  * [Download for MacOSX](https://github.com/openconnect/openconnect-gui/wiki/MacOSX)
  * [Issue tracker](https://github.com/openconnect/openconnect-gui/issues)
+ * [Frequently Asked Questions](https://github.com/openconnect/openconnect-gui/wiki/FAQ)
 
 ***
 ## Screenshots
