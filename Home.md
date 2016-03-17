@@ -1,1 +1,1 @@
-Welcome to OpenConnect graphical client wiki pages.
+Welcome to [OpenConnect graphical client](http://openconnect.github.io/openconnect-gui/) wiki pages.
