@@ -6,3 +6,8 @@
 ```
 https://server.ip/groupname
 ```
+***
+
+**Q:** Input Error: There is no script engine for file extension ".js"
+
+**A:** Maybe you associated ".js" file to another app, not JScript engine. To fix, see [here](http://www.winhelponline.com/blog/error-there-is-no-script-engine-for-file-extension-when-running-js-files/) or [here](http://digcode.com/posts/m3570/Input-Error-There-is-no-script-engine-for-file-extension-js?g=posts&m=3570)
